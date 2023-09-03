@@ -1,4 +1,4 @@
-[function documentaion ](#function-documentaion )
+[function documentaion ](https://github.com/kawthrbww/docoumntion/wiki/function-documentaion)
 
 
 ***
