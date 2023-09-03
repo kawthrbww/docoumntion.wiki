@@ -1,5 +1,5 @@
 [function documentaion ](#function-documentaion )
-[task orinted ](#task-orinted )
+[Task‐orinted ](#Task‐orinted )
 [Dr email aomaghraby@uqu.edu.sa](mailto:aomaghraby@uqu.edu.sa)
 ## vedio how to use calculater
 <div align="left">  
